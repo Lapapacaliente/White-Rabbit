@@ -1,2 +1,2 @@
 # White-Rabbit
-Es un repositorio donde hay una herramienta de OSINT hacia web
+Herramienta de OSINT hacia web, intuitivo, es una herramienta de ciberseguridad, busca archivos pdf, xlsx y dock relacionados
