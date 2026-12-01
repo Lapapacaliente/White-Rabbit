@@ -34,7 +34,7 @@ DORKS=(
 
 for dork in "${DORKS[@]}"; do
     QUERY=$(echo "$dork" | sed 's/ /+/g')
-    xdg-open "https://google.com{QUERY}" 2>/dev/null &
+    xdg-open "https://google.com/search?q=${QUERY}" 2>/dev/null &
     sleep 1
 done
 
